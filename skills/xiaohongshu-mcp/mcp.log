@@ -1,0 +1,164 @@
+time="2026-03-05T10:02:44+08:00" level=info msg="Registered 13 MCP tools"
+time="2026-03-05T10:02:44+08:00" level=info msg="MCP Server initialized with official SDK"
+time="2026-03-05T10:02:44+08:00" level=info msg="启动 HTTP 服务器: :18060"
+time="2026-03-05T10:03:00+08:00" level=warning msg="等待页面加载出现问题: {-32000 Execution context was destroyed. }，继续尝试"
+time="2026-03-05T10:03:06+08:00" level=info msg="获取有效图片：/Users/shiyi/.openclaw/workspace/skills/redbook-auto/output/cover_playwright.png"
+2026/03/05 10:03:06 INFO 图片已提交上传 index=1 path=/Users/shiyi/.openclaw/workspace/skills/redbook-auto/output/cover_playwright.png
+2026/03/05 10:03:07 INFO 等待图片上传 current=1 expected=1
+2026/03/05 10:03:07 INFO 图片上传完成 count=1
+time="2026-03-05T10:03:08+08:00" level=info msg="发布内容: title=MCP新版测试, images=1, tags=[], schedule=<nil>, original=false, visibility=, products=[]"
+2026/03/05 10:03:08 INFO 检查标题长度：通过
+2026/03/05 10:03:09 INFO 正文填写完成，准备等待后回点标题输入框
+2026/03/05 10:03:10 INFO 已回点标题输入框，继续后续发布流程
+2026/03/05 10:03:11 INFO 检查正文长度：通过
+2026/03/05 10:03:11 INFO 可见范围使用默认：公开可见
+time="2026-03-05T10:03:15+08:00" level=info msg="POST /api/v1/publish  200"
+[GIN] 2026/03/05 - 10:03:15 | 200 | 17.644344792s |             ::1 | POST     "/api/v1/publish"
+[GIN] 2026/03/05 - 10:03:27 | 400 |      33.041µs |             ::1 | GET      "/mcp"
+[GIN] 2026/03/05 - 10:03:52 | 400 |      25.625µs |             ::1 | GET      "/mcp"
+[GIN] 2026/03/05 - 10:03:55 | 400 |      39.542µs |             ::1 | GET      "/mcp"
+time="2026-03-05T10:05:09+08:00" level=warning msg="等待页面加载出现问题: {-32000 Execution context was destroyed. }，继续尝试"
+time="2026-03-05T10:05:18+08:00" level=info msg="获取有效图片：/Users/shiyi/.openclaw/workspace/skills/redbook-auto/output/cover_playwright.png"
+2026/03/05 10:05:18 INFO 图片已提交上传 index=1 path=/Users/shiyi/.openclaw/workspace/skills/redbook-auto/output/cover_playwright.png
+2026/03/05 10:05:19 INFO 等待图片上传 current=1 expected=1
+2026/03/05 10:05:19 INFO 图片上传完成 count=1
+time="2026-03-05T10:05:20+08:00" level=info msg="发布内容: title=太香了！MCP自动发布修复成功让我效率翻倍, images=1, tags=[], schedule=<nil>, original=false, visibility=, products=[]"
+2026/03/05 10:05:21 INFO 检查标题长度：通过
+2026/03/05 10:05:22 INFO 正文填写完成，准备等待后回点标题输入框
+2026/03/05 10:05:23 INFO 已回点标题输入框，继续后续发布流程
+2026/03/05 10:05:24 INFO 检查正文长度：通过
+2026/03/05 10:05:24 INFO 可见范围使用默认：公开可见
+time="2026-03-05T10:05:27+08:00" level=info msg="POST /api/v1/publish  200"
+[GIN] 2026/03/05 - 10:05:27 | 200 |    23.320884s |             ::1 | POST     "/api/v1/publish"
+time="2026-03-05T10:05:38+08:00" level=warning msg="等待页面加载出现问题: {-32000 Execution context was destroyed. }，继续尝试"
+time="2026-03-05T10:05:45+08:00" level=info msg="获取有效图片：/Users/shiyi/.openclaw/workspace/skills/redbook-auto/output/cover_playwright.png"
+2026/03/05 10:05:45 INFO 图片已提交上传 index=1 path=/Users/shiyi/.openclaw/workspace/skills/redbook-auto/output/cover_playwright.png
+2026/03/05 10:05:46 INFO 等待图片上传 current=1 expected=1
+2026/03/05 10:05:46 INFO 图片上传完成 count=1
+time="2026-03-05T10:05:47+08:00" level=info msg="发布内容: title=被问爆的介绍如何修复MCP小红书自动发, images=1, tags=[], schedule=<nil>, original=false, visibility=, products=[]"
+2026/03/05 10:05:48 INFO 检查标题长度：通过
+2026/03/05 10:05:49 INFO 正文填写完成，准备等待后回点标题输入框
+2026/03/05 10:05:50 INFO 已回点标题输入框，继续后续发布流程
+2026/03/05 10:05:51 INFO 检查正文长度：通过
+2026/03/05 10:05:51 INFO 可见范围使用默认：公开可见
+time="2026-03-05T10:05:54+08:00" level=info msg="POST /api/v1/publish  200"
+[GIN] 2026/03/05 - 10:05:54 | 200 | 19.815576542s |             ::1 | POST     "/api/v1/publish"
+time="2026-03-05T10:28:18+08:00" level=warning msg="等待页面加载出现问题: {-32000 Execution context was destroyed. }，继续尝试"
+time="2026-03-05T10:28:24+08:00" level=info msg="获取有效图片：/Users/shiyi/.openclaw/workspace/skills/redbook-auto/output/cover_playwright.png"
+2026/03/05 10:28:24 INFO 图片已提交上传 index=1 path=/Users/shiyi/.openclaw/workspace/skills/redbook-auto/output/cover_playwright.png
+2026/03/05 10:28:24 INFO 等待图片上传 current=1 expected=1
+2026/03/05 10:28:24 INFO 图片上传完成 count=1
+time="2026-03-05T10:28:25+08:00" level=info msg="发布内容: title=被问爆的吴梓赫老师战略营销方法论：渠道, images=1, tags=[], schedule=<nil>, original=false, visibility=, products=[]"
+2026/03/05 10:28:26 INFO 检查标题长度：通过
+2026/03/05 10:28:27 INFO 正文填写完成，准备等待后回点标题输入框
+2026/03/05 10:28:28 INFO 已回点标题输入框，继续后续发布流程
+2026/03/05 10:28:29 INFO 检查正文长度：通过
+2026/03/05 10:28:29 INFO 可见范围使用默认：公开可见
+time="2026-03-05T10:28:32+08:00" level=info msg="POST /api/v1/publish  200"
+[GIN] 2026/03/05 - 10:28:32 | 200 |    15.978129s |             ::1 | POST     "/api/v1/publish"
+time="2026-03-05T10:31:05+08:00" level=warning msg="等待页面加载出现问题: {-32000 Execution context was destroyed. }，继续尝试"
+time="2026-03-05T10:31:10+08:00" level=info msg="获取有效图片：/Users/shiyi/.openclaw/workspace/skills/redbook-auto/output/cover_playwright.png"
+2026/03/05 10:31:10 INFO 图片已提交上传 index=1 path=/Users/shiyi/.openclaw/workspace/skills/redbook-auto/output/cover_playwright.png
+2026/03/05 10:31:11 INFO 等待图片上传 current=1 expected=1
+2026/03/05 10:31:11 INFO 图片上传完成 count=1
+time="2026-03-05T10:31:12+08:00" level=info msg="发布内容: title=被问爆的吴梓赫：渠道不是流量入口，而是, images=1, tags=[], schedule=<nil>, original=false, visibility=, products=[]"
+2026/03/05 10:31:13 INFO 检查标题长度：通过
+2026/03/05 10:31:14 INFO 正文填写完成，准备等待后回点标题输入框
+2026/03/05 10:31:15 INFO 已回点标题输入框，继续后续发布流程
+2026/03/05 10:31:16 INFO 检查正文长度：通过
+2026/03/05 10:31:16 INFO 可见范围使用默认：公开可见
+time="2026-03-05T10:31:19+08:00" level=info msg="POST /api/v1/publish  200"
+[GIN] 2026/03/05 - 10:31:19 | 200 | 16.086368584s |             ::1 | POST     "/api/v1/publish"
+time="2026-03-05T10:31:39+08:00" level=error msg="POST /api/v1/publish  500"
+[GIN] 2026/03/05 - 10:31:39 | 500 |     144.041µs |             ::1 | POST     "/api/v1/publish"
+time="2026-03-05T10:31:53+08:00" level=warning msg="等待页面加载出现问题: {-32000 Execution context was destroyed. }，继续尝试"
+time="2026-03-05T10:31:58+08:00" level=info msg="获取有效图片：/Users/shiyi/.openclaw/workspace/skills/redbook-auto/output/cover_playwright.png"
+2026/03/05 10:31:58 INFO 图片已提交上传 index=1 path=/Users/shiyi/.openclaw/workspace/skills/redbook-auto/output/cover_playwright.png
+2026/03/05 10:31:58 INFO 等待图片上传 current=1 expected=1
+2026/03/05 10:31:58 INFO 图片上传完成 count=1
+time="2026-03-05T10:31:59+08:00" level=info msg="发布内容: title=吴梓赫：渠道是价值传递的桥梁, images=1, tags=[], schedule=<nil>, original=false, visibility=, products=[]"
+2026/03/05 10:32:00 INFO 检查标题长度：通过
+2026/03/05 10:32:01 INFO 正文填写完成，准备等待后回点标题输入框
+2026/03/05 10:32:02 INFO 已回点标题输入框，继续后续发布流程
+2026/03/05 10:32:03 INFO 检查正文长度：通过
+2026/03/05 10:32:03 INFO 可见范围使用默认：公开可见
+time="2026-03-05T10:32:06+08:00" level=info msg="POST /api/v1/publish  200"
+[GIN] 2026/03/05 - 10:32:06 | 200 | 15.453880708s |             ::1 | POST     "/api/v1/publish"
+time="2026-03-05T10:40:23+08:00" level=error msg="POST /api/v1/publish  400"
+[GIN] 2026/03/05 - 10:40:23 | 400 |     432.834µs |             ::1 | POST     "/api/v1/publish"
+time="2026-03-05T10:40:48+08:00" level=info msg="获取有效图片：/Users/shiyi/.openclaw/workspace/skills/redbook-auto/output/cover_playwright.png"
+2026/03/05 10:40:48 INFO 图片已提交上传 index=1 path=/Users/shiyi/.openclaw/workspace/skills/redbook-auto/output/cover_playwright.png
+2026/03/05 10:40:49 INFO 等待图片上传 current=1 expected=1
+2026/03/05 10:40:49 INFO 图片上传完成 count=1
+time="2026-03-05T10:40:50+08:00" level=info msg="发布内容: title=品牌的三个进化维度, images=1, tags=[], schedule=<nil>, original=false, visibility=, products=[]"
+2026/03/05 10:40:51 INFO 检查标题长度：通过
+2026/03/05 10:40:52 INFO 正文填写完成，准备等待后回点标题输入框
+2026/03/05 10:40:53 INFO 已回点标题输入框，继续后续发布流程
+2026/03/05 10:40:54 INFO 检查正文长度：通过
+2026/03/05 10:40:54 INFO 可见范围使用默认：公开可见
+time="2026-03-05T10:40:57+08:00" level=info msg="POST /api/v1/publish  200"
+[GIN] 2026/03/05 - 10:40:57 | 200 | 16.313695625s |             ::1 | POST     "/api/v1/publish"
+[GIN] 2026/03/10 - 12:50:31 | 405 |    3.215917ms |             ::1 | GET      "/mcp"
+[GIN] 2026/03/10 - 12:50:41 | 405 |      54.708µs |             ::1 | GET      "/mcp"
+time="2026-03-10T12:50:57+08:00" level=info msg="获取有效图片：/Users/shiyi/.openclaw/workspace/skills/redbook-auto/output/cover_playwright.png"
+2026/03/10 12:50:57 INFO 图片已提交上传 index=1 path=/Users/shiyi/.openclaw/workspace/skills/redbook-auto/output/cover_playwright.png
+2026/03/10 12:50:57 INFO 等待图片上传 current=1 expected=1
+2026/03/10 12:50:57 INFO 图片上传完成 count=1
+time="2026-03-10T12:50:58+08:00" level=info msg="发布内容: title=被问爆的帮我发一篇关于如何使用Open, images=1, tags=[], schedule=<nil>, original=false, visibility=, products=[]"
+2026/03/10 12:50:59 INFO 检查标题长度：通过
+2026/03/10 12:51:00 INFO 正文填写完成，准备等待后回点标题输入框
+2026/03/10 12:51:01 INFO 已回点标题输入框，继续后续发布流程
+2026/03/10 12:51:02 INFO 检查正文长度：通过
+2026/03/10 12:51:02 INFO 可见范围使用默认：公开可见
+time="2026-03-10T12:51:05+08:00" level=info msg="POST /api/v1/publish  200"
+[GIN] 2026/03/10 - 12:51:05 | 200 | 16.525264917s |             ::1 | POST     "/api/v1/publish"
+time="2026-03-10T12:51:35+08:00" level=error msg="POST /api/v1/publish  500"
+[GIN] 2026/03/10 - 12:51:35 | 500 |     175.917µs |             ::1 | POST     "/api/v1/publish"
+time="2026-03-10T12:51:49+08:00" level=error msg="POST /api/v1/publish  400"
+[GIN] 2026/03/10 - 12:51:49 | 400 |     118.542µs |             ::1 | POST     "/api/v1/publish"
+time="2026-03-10T12:52:12+08:00" level=warning msg="等待页面加载出现问题: {-32000 Execution context was destroyed. }，继续尝试"
+time="2026-03-10T12:52:17+08:00" level=info msg="获取有效图片：/Users/shiyi/.openclaw/workspace/skills/redbook-auto/output/openclaw_cover.png"
+2026/03/10 12:52:17 INFO 图片已提交上传 index=1 path=/Users/shiyi/.openclaw/workspace/skills/redbook-auto/output/openclaw_cover.png
+2026/03/10 12:52:17 INFO 等待图片上传 current=1 expected=1
+2026/03/10 12:52:17 INFO 图片上传完成 count=1
+time="2026-03-10T12:52:18+08:00" level=info msg="发布内容: title=AI神器OpenClaw深度教程🔥效率翻倍, images=1, tags=[OpenClaw AI工具 效率神器 自动化办公 打工人必备 人工智能 教程分享 效率提升 科技改变生活], schedule=<nil>, original=false, visibility=, products=[]"
+2026/03/10 12:52:19 INFO 检查标题长度：通过
+2026/03/10 12:52:20 INFO 正文填写完成，准备等待后回点标题输入框
+2026/03/10 12:52:21 INFO 已回点标题输入框，继续后续发布流程
+2026/03/10 12:52:25 INFO 成功点击标签联想选项 tag=OpenClaw
+2026/03/10 12:52:28 INFO 成功点击标签联想选项 tag=AI工具
+2026/03/10 12:52:30 INFO 成功点击标签联想选项 tag=效率神器
+2026/03/10 12:52:32 INFO 成功点击标签联想选项 tag=自动化办公
+2026/03/10 12:52:35 INFO 成功点击标签联想选项 tag=打工人必备
+2026/03/10 12:52:37 INFO 成功点击标签联想选项 tag=人工智能
+2026/03/10 12:52:39 INFO 成功点击标签联想选项 tag=教程分享
+2026/03/10 12:52:42 INFO 成功点击标签联想选项 tag=效率提升
+2026/03/10 12:52:44 INFO 成功点击标签联想选项 tag=科技改变生活
+2026/03/10 12:52:46 INFO 检查正文长度：通过
+2026/03/10 12:52:46 INFO 可见范围使用默认：公开可见
+time="2026-03-10T12:52:49+08:00" level=info msg="POST /api/v1/publish  200"
+[GIN] 2026/03/10 - 12:52:49 | 200 | 39.257164375s |             ::1 | POST     "/api/v1/publish"
+time="2026-03-10T19:06:27+08:00" level=warning msg="等待页面加载出现问题: {-32000 Execution context was destroyed. }，继续尝试"
+time="2026-03-10T19:06:33+08:00" level=info msg="获取有效图片：/Users/shiyi/.openclaw/workspace/skills/redbook-auto/output/openlaw_cover.png"
+2026/03/10 19:06:33 INFO 图片已提交上传 index=1 path=/Users/shiyi/.openclaw/workspace/skills/redbook-auto/output/openlaw_cover.png
+2026/03/10 19:06:34 INFO 等待图片上传 current=1 expected=1
+2026/03/10 19:06:34 INFO 图片上传完成 count=1
+time="2026-03-10T19:06:35+08:00" level=warning msg="标签数量超过10，截取前10个标签"
+time="2026-03-10T19:06:35+08:00" level=info msg="发布内容: title=OpenLaw法律AI神器⚖️普通人也能秒懂法律, images=1, tags=[OpenLaw 法律AI 法律咨询 合同审查 劳动仲裁 消费者维权 法律常识 自我保护 打工人必备 生活技巧], schedule=<nil>, original=false, visibility=, products=[]"
+2026/03/10 19:06:35 INFO 检查标题长度：通过
+2026/03/10 19:06:36 INFO 正文填写完成，准备等待后回点标题输入框
+2026/03/10 19:06:37 INFO 已回点标题输入框，继续后续发布流程
+2026/03/10 19:06:42 INFO 成功点击标签联想选项 tag=OpenLaw
+2026/03/10 19:06:44 INFO 成功点击标签联想选项 tag=法律AI
+2026/03/10 19:06:46 INFO 成功点击标签联想选项 tag=法律咨询
+2026/03/10 19:06:49 INFO 成功点击标签联想选项 tag=合同审查
+2026/03/10 19:06:51 INFO 成功点击标签联想选项 tag=劳动仲裁
+2026/03/10 19:06:53 INFO 成功点击标签联想选项 tag=消费者维权
+2026/03/10 19:06:56 INFO 成功点击标签联想选项 tag=法律常识
+2026/03/10 19:06:58 INFO 成功点击标签联想选项 tag=自我保护
+2026/03/10 19:07:00 INFO 成功点击标签联想选项 tag=打工人必备
+2026/03/10 19:07:03 INFO 成功点击标签联想选项 tag=生活技巧
+2026/03/10 19:07:04 INFO 检查正文长度：通过
+2026/03/10 19:07:04 INFO 可见范围使用默认：公开可见
+time="2026-03-10T19:07:07+08:00" level=info msg="POST /api/v1/publish  200"
+[GIN] 2026/03/10 - 19:07:07 | 200 | 43.128862375s |             ::1 | POST     "/api/v1/publish"

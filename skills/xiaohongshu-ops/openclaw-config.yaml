@@ -1,0 +1,25 @@
+# OpenClaw 小红书运营 Skill 配置
+# 将此文件内容合并到 ~/.openclaw/config.yaml 或作为独立 skills 配置
+
+skills:
+  xiaohongshu-ops:
+    enabled: true
+    # 首次运行需要登录小红书
+    require_login: true
+    # 浏览器配置
+    browser:
+      profile: openclaw
+      headless: false  # 需要可见浏览器进行登录
+    # 默认人设
+    persona:虾薯
+    # 功能开关
+    features:
+      auto_publish: true      # 自动发布
+      auto_reply: true        # 自动回复
+      viral_copy: true        # 爆款复刻
+      note_download: true     # 笔记下载
+    # 风控设置
+    safety:
+      confirm_before_publish: true  # 发布前确认
+      max_replies_per_session: 10   # 每轮最多回复数
+      reply_interval_seconds: 10    # 回复间隔

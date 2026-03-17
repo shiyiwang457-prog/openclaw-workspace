@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  width: 1080px;
+  height: 1440px;
+  background: linear-gradient(135deg, #1e3c72 0%, #2a5298 50%, #7e8ba3 100%);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+/* 背景装饰 */
+.bg-circle {
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.08);
+}
+.bg-circle-1 {
+  width: 700px;
+  height: 700px;
+  top: -250px;
+  right: -250px;
+}
+.bg-circle-2 {
+  width: 500px;
+  height: 500px;
+  bottom: -150px;
+  left: -150px;
+}
+.bg-circle-3 {
+  width: 350px;
+  height: 350px;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: rgba(255, 255, 255, 0.05);
+}
+
+/* 主容器 */
+.container {
+  position: relative;
+  z-index: 10;
+  text-align: center;
+  padding: 60px;
+}
+
+/* Logo/图标区域 */
+.logo-area {
+  margin-bottom: 50px;
+}
+.logo-icon {
+  width: 200px;
+  height: 200px;
+  background: linear-gradient(145deg, #ffffff 0%, #f5f5f5 100%);
+  border-radius: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+  box-shadow: 0 25px 70px rgba(0, 0, 0, 0.4);
+  font-size: 100px;
+}
+
+/* 品牌名 */
+.brand {
+  font-size: 60px;
+  font-weight: 800;
+  color: #fff;
+  margin-bottom: 25px;
+  text-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+  letter-spacing: 6px;
+}
+
+/* 主标题 */
+.main-title {
+  font-size: 68px;
+  font-weight: 900;
+  color: #fff;
+  margin-bottom: 35px;
+  line-height: 1.2;
+  text-shadow: 0 6px 30px rgba(0, 0, 0, 0.35);
+}
+
+/* 副标题 */
+.subtitle {
+  font-size: 40px;
+  color: rgba(255, 255, 255, 0.95);
+  margin-bottom: 55px;
+  font-weight: 500;
+}
+
+/* 特色标签 */
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 22px;
+  margin-bottom: 70px;
+}
+.tag {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  padding: 18px 36px;
+  border-radius: 50px;
+  color: #fff;
+  font-size: 30px;
+  font-weight: 600;
+  border: 2px solid rgba(255, 255, 255, 0.25);
+}
+
+/* 底部信息 */
+.footer {
+  position: absolute;
+  bottom: 70px;
+  left: 0;
+  right: 0;
+  text-align: center;
+}
+.footer-text {
+  font-size: 34px;
+  color: rgba(255, 255, 255, 0.9);
+  font-weight: 600;
+}
+.footer-icon {
+  font-size: 38px;
+  margin-right: 12px;
+}
+
+/* 装饰元素 */
+.sparkle {
+  position: absolute;
+  font-size: 42px;
+}
+.sparkle-1 { top: 180px; left: 130px; }
+.sparkle-2 { top: 320px; right: 160px; }
+.sparkle-3 { bottom: 320px; left: 180px; }
+.sparkle-4 { bottom: 280px; right: 140px; }
+</style>
+</head>
+<body>
+  <!-- 背景装饰 -->
+  <div class="bg-circle bg-circle-1"></div>
+  <div class="bg-circle bg-circle-2"></div>
+  <div class="bg-circle bg-circle-3"></div>
+  
+  <!-- 装饰元素 -->
+  <div class="sparkle sparkle-1">⚖️</div>
+  <div class="sparkle sparkle-2">📋</div>
+  <div class="sparkle sparkle-3">✅</div>
+  <div class="sparkle sparkle-4">🔍</div>
+  
+  <div class="container">
+    <!-- Logo -->
+    <div class="logo-area">
+      <div class="logo-icon">⚖️</div>
+    </div>
+    
+    <!-- 品牌名 -->
+    <div class="brand">OPENLAW</div>
+    
+    <!-- 主标题 -->
+    <div class="main-title">法律AI<br>神器介绍</div>
+    
+    <!-- 副标题 -->
+    <div class="subtitle">普通人也能秒懂法律</div>
+    
+    <!-- 特色标签 -->
+    <div class="tags">
+      <div class="tag">⚖️ 智能咨询</div>
+      <div class="tag">📋 合同审查</div>
+      <div class="tag">✅ 维权助手</div>
+    </div>
+  </div>
+  
+  <!-- 底部 -->
+  <div class="footer">
+    <div class="footer-text">
+      <span class="footer-icon">🛡️</span>
+      你的随身法律顾问
+    </div>
+  </div>
+</body>
+</html>

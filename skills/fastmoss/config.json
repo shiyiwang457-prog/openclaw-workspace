@@ -1,0 +1,23 @@
+{
+  "name": "fastmoss",
+  "description": "FastMoss TikTok电商数据分析API",
+  "base_url": "https://openapi.fastmoss.com",
+  "version": "v1",
+  "auth": {
+    "type": "oauth2",
+    "client_id": "ifkfFp8cgtow9TPy",
+    "client_secret": "geluqvyofweslhscducewovgbruanufm"
+  },
+  "endpoints": {
+    "token": "/v1/token",
+    "product_search": "/product/v1/search",
+    "video_ranking": "/v1/videos/ranking",
+    "shop_ranking": "/v1/shops/ranking"
+  },
+  "default_params": {
+    "date_range": "7d",
+    "limit": 100,
+    "region": "US",
+    "sort": "sales"
+  }
+}
